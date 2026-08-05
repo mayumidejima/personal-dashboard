@@ -34,34 +34,19 @@
     <section class="card">
       <h2 class="card-title">天気</h2>
       <div class="weather">
-        <p class="weather-temp">26℃</p>
-        <p class="weather-city">東京 / 晴れ</p>
-        <p class="weather-sub">最高 28℃ ・ 最低 21℃</p>
+        <p class="weather-temp" id="weather-temp">--℃</p>
+        <p class="weather-city" id="weather-city">東京 / 取得中…</p>
+        <p class="weather-sub" id="weather-sub">最高 --℃ ・ 最低 --℃</p>
       </div>
     </section>
 
     <section class="card">
       <h2 class="card-title">TODO</h2>
-      <ul class="todo-list">
-        <li>
-          <label>
-            <input type="checkbox">
-            <span>買い物に行く</span>
-          </label>
-        </li>
-        <li>
-          <label>
-            <input type="checkbox" checked>
-            <span>レポート提出</span>
-          </label>
-        </li>
-        <li>
-          <label>
-            <input type="checkbox">
-            <span>本を1章読む</span>
-          </label>
-        </li>
-      </ul>
+      <ul class="todo-list" id="todo-list"></ul>
+      <form class="todo-form" id="todo-form">
+        <input type="text" id="todo-input" placeholder="やることを入力" autocomplete="off">
+        <button type="submit">追加</button>
+      </form>
     </section>
   </main>
 
