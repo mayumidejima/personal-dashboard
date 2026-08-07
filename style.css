@@ -37,6 +37,12 @@ body {
   font-size: 14px;
 }
 
+.page-summary {
+  margin: 10px 0 0;
+  color: var(--text);
+  font-size: 14px;
+}
+
 .board {
   max-width: 960px;
   margin: 0 auto;
